@@ -11,3 +11,5 @@ CREATE TABLE IF NOT EXISTS usuarios (
     idade INTEGER
     )
 ''')
+
+print("banco criadp com sucesso")
